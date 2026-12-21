@@ -1,0 +1,14 @@
+interface:
+  display_name: Engineering Career Advisor
+  short_description: Research roles, tailor CVs and plan career moves
+  default_prompt: Use $build-engineering-career to compare my strongest engineering
+    opportunities and tailor my CV to the best fit.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
